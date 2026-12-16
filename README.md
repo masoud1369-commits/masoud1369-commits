@@ -1,16 +1,35 @@
-## Hi there 👋
+<img src="./header.svg" width="100%" alt="Masoud Moeini · Full-stack developer specializing in PHP, custom CMS, commerce and data" />
 
-<!--
-**masoud1369-commits/masoud1369-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[**Engineering portfolio**](https://github.com/masoud1369-commits/project-portfolio) &nbsp; · &nbsp; [**PHP code samples**](https://github.com/masoud1369-commits/php-engineering-lab) &nbsp; · &nbsp; [**نمونه‌کارها به فارسی**](https://github.com/masoud1369-commits/project-portfolio/blob/HEAD/README.fa.md)
 
-Here are some ideas to get you started:
+I build PHP applications for the people who publish content, manage orders and support customers. My work spans data modeling, API design, browser interfaces and production releases.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured work · Shasta CMS
+
+A product can belong to a company, a holding group, a category and a province. An editor should only need to enter it once.
+
+I built a custom CMS layer on WordPress that turns that one entry into several ways to explore a corporate catalog. The PHP modules manage product records and relationships. Editors control the company directory, organization chart and interactive map through reusable Elementor widgets.
+
+[Explore the content model and editorial workflow →](https://github.com/masoud1369-commits/project-portfolio#shasta-cms)
+
+### Read the PHP
+
+Four independent examples with synthetic data. Try the web catalog or run the three command-line examples with `php demo.php`.
+
+| Example | Engineering problem |
+| --- | --- |
+| [Product catalog](https://github.com/masoud1369-commits/php-engineering-lab/blob/HEAD/src/Catalog.php) | Share filtering logic between a responsive web interface and a JSON endpoint. |
+| [Editorial workflow](https://github.com/masoud1369-commits/php-engineering-lab/blob/HEAD/src/Publishing.php) | Prevent stale approvals and keep drafts out of the public view. |
+| [Checkout arithmetic](https://github.com/masoud1369-commits/php-engineering-lab/blob/HEAD/src/Allocation.php) | Split a discount across a basket without losing a cent. |
+| [Scheduling](https://github.com/masoud1369-commits/php-engineering-lab/blob/HEAD/src/Availability.php) | Find free time when bookings overlap or cross business hours. |
+
+### Beyond the CMS
+
+- **Commerce** · WooCommerce checkout extensions, Jalali delivery scheduling, customer accounts and invoice widgets.
+- **Customer support** · A WordPress REST assistant with curated knowledge, independent sessions and conversation history.
+- **Media intelligence** · Django and React workspaces for tracing coverage across publishers.
+- **Field operations** · A map-based sales workflow that links buildings, visit history and territories.
+
+**Stack** &nbsp; PHP · WordPress · WooCommerce · JavaScript · TypeScript · React · Python · Django · SQL · Docker
+
+<sub>Tehran, Iran &nbsp; / &nbsp; Public examples are independent demonstrations. Client implementations remain private.</sub>
