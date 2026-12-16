@@ -12,6 +12,18 @@ I built a custom CMS layer on WordPress that turns that one entry into several w
 
 [Explore the content model and editorial workflow →](https://github.com/masoud1369-commits/project-portfolio#shasta-cms)
 
+### Interactive project demos
+
+| [Shasta CMS](https://github.com/masoud1369-commits/shasta-cms) · PHP | [Datak analytics](https://github.com/masoud1369-commits/datak-campaign-analytics) · PHP |
+| --- | --- |
+| [![Shasta CMS](https://raw.githubusercontent.com/masoud1369-commits/shasta-cms/HEAD/screens/desktop.png)](https://github.com/masoud1369-commits/shasta-cms) | [![Datak analytics](https://raw.githubusercontent.com/masoud1369-commits/datak-campaign-analytics/HEAD/screens/desktop.png)](https://github.com/masoud1369-commits/datak-campaign-analytics) |
+| Edit one product and preview the company catalog. | Switch landing pages without losing visit history. |
+| **[Rasad media monitor](https://github.com/masoud1369-commits/rasad-media-monitor)** | **[Fiber field operations](https://github.com/masoud1369-commits/fiber-field-operations)** |
+| [![Rasad media monitor](https://raw.githubusercontent.com/masoud1369-commits/rasad-media-monitor/HEAD/screens/desktop.png)](https://github.com/masoud1369-commits/rasad-media-monitor) | [![Fiber field operations](https://raw.githubusercontent.com/masoud1369-commits/fiber-field-operations/HEAD/screens/desktop.png)](https://github.com/masoud1369-commits/fiber-field-operations) |
+| Trace a weekly change back to individual headlines. | Record repeat visits without double-counting buildings. |
+
+Each repository includes a downloadable offline demo, desktop and mobile screenshots, and an architecture diagram. All examples use fictional data.
+
 ### Read the PHP
 
 Four independent examples with synthetic data. Try the web catalog or run the three command-line examples with `php demo.php`.
