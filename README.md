@@ -1,60 +1,41 @@
-<img src="./header.svg" width="100%" alt="Masoud Moeini · Full-stack developer specializing in PHP, custom CMS, commerce and data" />
+![Masoud Moeini · Full-stack developer in Tehran](./header.svg)
 
-[**Engineering portfolio**](https://github.com/masoud1369-commits/project-portfolio) &nbsp; · &nbsp; [**PHP code samples**](https://github.com/masoud1369-commits/php-engineering-lab) &nbsp; · &nbsp; [**نمونه‌کارها به فارسی**](https://github.com/masoud1369-commits/project-portfolio/blob/HEAD/README.fa.md)
+[فارسی](./README.fa.md) · [Project notes](https://github.com/masoud1369-commits/project-portfolio) · [PHP examples](https://github.com/masoud1369-commits/php-engineering-lab)
 
-I designed and built [Datak](https://datak.ir/) and [Shasta](https://ssic.ir/) end to end. At Datak I built the site and its features, including the customer assistant, campaign reporting and two browser games. At Shasta I built the corporate site, company directory, product catalog and interactive map.
+You have two guesses left. You tap **Submit** twice. How many guesses should that cost?
 
-### Two games, two different clocks
+That’s a small detail from [Persian Word Finder](https://datak.ir/game_club/), one of two games I built for Datak. The server checks which turn you’re on, so a second tap can’t spend another guess. I like working on the parts of a website you only notice when they go wrong.
 
-I built [Datak Game Club](https://datak.ir/game_club/) with **JavaScript, PHP, WordPress REST API and MySQL**.
+I’m Masoud, a developer in Tehran. I designed and built [Datak](https://datak.ir/) and [Shasta](https://ssic.ir/) from the ground up. These days I’m working on how to give a language model just enough of a company’s documents to answer a question.
 
-- **Persian Word Finder** gives players ten words a day and six attempts per word. A double tap must not cost a guess. The server compares the submitted turn number with the stored guess count before accepting a move.
-- **Datak Trivia** is a timed quiz with one entry per month. Editors set the duration and question count. At the finish, players see correct, missed and unanswered questions alongside their rank.
+### On my desk · [Context Meter](https://github.com/masoud1369-commits/context-meter)
 
-Both games share one player profile. I kept the daily word leaderboard separate from the monthly quiz results.
+What happens when the best match is too long? I made a small playground where you can change the budget and see exactly what goes into the prompt. Try it in English or Persian.
 
-### Maps and 3D interfaces
+[![Last change to Context Meter](https://img.shields.io/github/last-commit/masoud1369-commits/context-meter?label=last%20change&color=087e72&style=flat-square)](https://github.com/masoud1369-commits/context-meter/commits/HEAD/)
 
-**[Fiber field operations](https://fiber.datak.ir/)** · Python, JavaScript, MapLibre. I built the visit workflow around buildings. A second visit changes the pin and the visit history, but adds no new building to coverage. [Try the public demo with fictional records](https://github.com/masoud1369-commits/fiber-field-operations).
+### A few things to try
 
-**TPICO web design concept** · Three.js, WebGL. I modeled a capsule from cylinders and hemispheres, then tied its position and rotation to page scroll. I used the bounds of text blocks to mask the scene where it would compete with the copy.
-
-### Tools
-
-**Day to day:** PHP, JavaScript, Python, SQL · WordPress, Django, React  
-**Also worked with:** ASP.NET · Some hands-on experience with C
-
-### AI and retrieval
-
-**[Context Meter](https://github.com/masoud1369-commits/context-meter)** · My open-source retrieval playground. Shrink the token window and see why a shorter passage can replace a higher-ranked one. Try English or Persian examples offline, or run the CLI for exact token counts.
-
-**Internal RAG system** · I built the component that indexes company information as vectors and controls token use. I’m working on the retrieval step: selecting passages that answer the question while keeping the model input within budget. The index and company data are private.
-
-**[Datak customer assistant](https://datak.ir/)** · In my WordPress REST implementation, the assistant draws on two sources: current service information and relevant excerpts from a reference file. I kept archived prices separate from current offers. The request takes at most six recent messages, up to 700 characters each, and reserves a separate limit of 700 tokens for the reply.
-
-### CMS
-
-**[Shasta catalog](https://github.com/masoud1369-commits/shasta-cms)** · Try renaming a company in [the PHP example](https://github.com/masoud1369-commits/shasta-cms/blob/HEAD/demo.php). Two product cards change because both refer to the company by ID. On the website, the directory, map and catalog are separate views editors can manage in Elementor.
-
-### Interactive project demos
-
-| [Shasta CMS](https://github.com/masoud1369-commits/shasta-cms) · PHP | [Datak analytics](https://github.com/masoud1369-commits/datak-campaign-analytics) · PHP |
+| Search & content | Maps & news |
 | --- | --- |
-| [![Shasta CMS](https://raw.githubusercontent.com/masoud1369-commits/shasta-cms/HEAD/screens/desktop.png)](https://github.com/masoud1369-commits/shasta-cms) | [![Datak analytics](https://raw.githubusercontent.com/masoud1369-commits/datak-campaign-analytics/HEAD/screens/desktop.png)](https://github.com/masoud1369-commits/datak-campaign-analytics) |
-| Edit one product and preview the company catalog. | Switch landing pages without losing visit history. |
-| **[Rasad media monitor](https://github.com/masoud1369-commits/rasad-media-monitor)** | **[Fiber field operations](https://github.com/masoud1369-commits/fiber-field-operations)** |
-| [![Rasad media monitor](https://raw.githubusercontent.com/masoud1369-commits/rasad-media-monitor/HEAD/screens/desktop.png)](https://github.com/masoud1369-commits/rasad-media-monitor) | [![Fiber field operations](https://raw.githubusercontent.com/masoud1369-commits/fiber-field-operations/HEAD/screens/desktop.png)](https://github.com/masoud1369-commits/fiber-field-operations) |
-| Trace a weekly change back to individual headlines. | Record repeat visits without double-counting buildings. |
+| [![Context Meter](https://raw.githubusercontent.com/masoud1369-commits/context-meter/HEAD/preview.png)](https://github.com/masoud1369-commits/context-meter)<br>**[Context Meter](https://github.com/masoud1369-commits/context-meter)**<br>Cut the budget from 80 to 72 tokens. A shorter passage now gets a turn. | [![Fiber operations](https://raw.githubusercontent.com/masoud1369-commits/fiber-field-operations/HEAD/screens/desktop.png)](https://github.com/masoud1369-commits/fiber-field-operations)<br>**[Fiber operations](https://github.com/masoud1369-commits/fiber-field-operations)**<br>Two visits, one building. The pin changes color; the coverage count stays put. |
+| [![Shasta CMS](https://raw.githubusercontent.com/masoud1369-commits/shasta-cms/HEAD/screens/desktop.png)](https://github.com/masoud1369-commits/shasta-cms)<br>**[Shasta CMS](https://github.com/masoud1369-commits/shasta-cms)**<br>Rename a company once. Both product cards pick up the new name. | [![Rasad](https://raw.githubusercontent.com/masoud1369-commits/rasad-media-monitor/HEAD/screens/desktop.png)](https://github.com/masoud1369-commits/rasad-media-monitor)<br>**[Rasad](https://github.com/masoud1369-commits/rasad-media-monitor)**<br>What made the chart jump that day? Follow the spike back to the headlines. |
 
-Each repository includes a downloadable offline demo, desktop and mobile screenshots, and an architecture diagram. All examples use fictional data.
+The examples use fictional data. The [live fiber map](https://fiber.datak.ir/) is for the field team.
 
-### Read the PHP
+### A little room for the text
 
-Four independent examples with synthetic data. Try the web catalog or run the three command-line examples with `php demo.php`.
+In a Three.js concept for TPICO, a capsule turns as you scroll. The part I enjoyed was getting it out of the way: I used the edges of each paragraph to mask the 3D scene, so the words stayed easy to read.
 
-| Example | Engineering problem |
-| --- | --- |
-| [Product catalog](https://github.com/masoud1369-commits/php-engineering-lab/blob/HEAD/src/Catalog.php) | Share filtering logic between a responsive web interface and a JSON endpoint. |
-| [Editorial workflow](https://github.com/masoud1369-commits/php-engineering-lab/blob/HEAD/src/Publishing.php) | Prevent stale approvals and keep drafts out of the public view. |
-| [Checkout arithmetic](https://github.com/masoud1369-commits/php-engineering-lab/blob/HEAD/src/Allocation.php) | Split a discount across a basket without losing a cent. |
-| [Scheduling](https://github.com/masoud1369-commits/php-engineering-lab/blob/HEAD/src/Availability.php) | Find free time when bookings overlap or cross business hours. |
+<details>
+<summary>Tools, code and activity</summary>
+
+<img src="https://skillicons.dev/icons?i=php,js,python,django,react,wordpress,postgres,threejs&perline=4" alt="PHP, JavaScript, Python, Django, React, WordPress, PostgreSQL and Three.js" width="210">
+
+I’ve also worked with ASP.NET and written a little C. The games use JavaScript, PHP, the WordPress REST API and MySQL.
+
+[Browse the code](https://github.com/masoud1369-commits?tab=repositories) · [Contribution history](https://github.com/masoud1369-commits#js-contribution-activity)
+
+![Public contribution graph](https://ghchart.rshah.org/087e72/masoud1369-commits)
+
+</details>
