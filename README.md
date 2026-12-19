@@ -9,6 +9,8 @@ I built the entire [Shasta corporate website](https://ssic.ir/), including its p
 
 ### AI and retrieval
 
+**[Context Meter](https://github.com/masoud1369-commits/context-meter)** · My open-source retrieval playground. Shrink the token window and see why a shorter passage can replace a higher-ranked one. Try English or Persian examples offline, or run the CLI for exact token counts.
+
 **Internal RAG system** · I built the component that indexes company information as vectors and controls token use. I’m working on the retrieval step: selecting passages that answer the question while keeping the model input within budget. The index and company data are private.
 
 **[Datak customer assistant](https://datak.ir/)** · In my WordPress REST implementation, the assistant draws on two sources: current service information and relevant excerpts from a reference file. I kept archived prices separate from current offers. The request takes at most six recent messages, up to 700 characters each, and reserves a separate limit of 700 tokens for the reply.
