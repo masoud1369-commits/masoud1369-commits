@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="296" viewBox="0 0 960 296">
+<title>Masoud Moeini · From idea to product</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#11172e"/><stop offset=".6" stop-color="#20204b"/><stop offset="1" stop-color="#10384a"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#ffce85"/><stop offset=".4" stop-color="#c6a1ff"/><stop offset="1" stop-color="#5bf6d5"/></linearGradient>
+</defs>
+<style>
+text{font-family:Arial,sans-serif;fill:#f6f7ff}
+.label{font:bold 18px monospace;letter-spacing:2px}
+@media(prefers-reduced-motion:no-preference){
+#trace{animation:draw 8s infinite}
+@keyframes draw{0%{stroke-dashoffset:720}75%,95%{stroke-dashoffset:0}100%{opacity:0}}
+.stage{animation:pulse 8s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%,23%,100%{transform:scale(1)}10%{transform:scale(1.16)}}
+#type{animation:typing 8s steps(23) infinite}
+@keyframes typing{0%{width:0}35%,100%{width:320px}}
+}
+</style>
+<clipPath id="clip"><rect id="type" x="586" y="42" width="320" height="45"/></clipPath>
+<rect width="960" height="296" rx="22" fill="url(#bg)"/>
+<text x="46" y="78" font-size="49" font-weight="bold">Masoud Moeini</text>
+<text x="588" y="71" clip-path="url(#clip)" style="font:22px monospace;fill:#78f4d2">~/ from idea to product</text>
+<path d="M48 110H912" stroke="#ffffff" opacity=".16"/>
+<path d="M120 183H840" stroke="#637195" stroke-width="2" stroke-dasharray="4 8"/>
+<path id="trace" d="M120 183H840" stroke="url(#line)" stroke-width="3" stroke-dasharray="720"/>
+<g fill="#14203a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<g class="stage" stroke="#ffce85"><circle cx="120" cy="183" r="44"/><path d="M113 195Q112 190 108 186a16 16 0 1 1 24 0Q128 190 127 195ZM115 201h10M118 206h4"/></g>
+<g class="stage" style="animation-delay:2s" stroke="#c6a1ff"><circle cx="360" cy="183" r="44"/><rect x="338" y="165" width="44" height="36" rx="5"/><path d="M338 176h44M354 176v25M363 185h11M363 192h6"/></g>
+<g class="stage" style="animation-delay:4s" stroke="#89ccff"><circle cx="600" cy="183" r="44"/><path d="M587 173l-11 10 11 10M613 173l11 10-11 10M604 165l-8 36"/></g>
+<g class="stage" style="animation-delay:6s" stroke="#5bf6d5"><circle cx="840" cy="183" r="44"/><path d="M817 170l23-11 23 11v25l-23 12-23-12zM817 170l23 12 23-12M840 182v25M829 165l23 11"/></g>
+</g><g text-anchor="middle"><text class="label" x="120" y="264">IDEA</text><text class="label" x="360" y="264">DESIGN</text><text class="label" x="600" y="264">CODE</text><text class="label" x="840" y="264">PRODUCT</text></g></svg>
