@@ -1,4 +1,4 @@
-# مسعود معینی
+![مسعود معینی؛ از ایده تا محصول](./journey.svg)
 
 [English](./README.md) · [یادداشت‌های پروژه‌ها](https://github.com/masoud1369-commits/project-portfolio/blob/HEAD/README.fa.md) · [نمونه‌کدهای PHP](https://github.com/masoud1369-commits/php-engineering-lab)
 
@@ -31,3 +31,13 @@
 در طرح مفهومی تیپیکو، یک کپسول سه‌بعدی با اسکرول صفحه می‌چرخد. قسمت جالب کار برایم این بود که چطور از جلوی نوشته‌ها کنار برود. از مرز کادرهای متن استفاده کردم تا هرجا لازم بود، بخشی از صحنهٔ Three.js را بپوشانم.
 
 بازی‌ها را با JavaScript، PHP، رابط REST وردپرس و MySQL ساختم. با ASP.NET هم کار کرده‌ام و تجربهٔ مقدماتی با زبان C دارم.
+
+### ابزارها و فعالیت‌ها
+
+<img src="https://skillicons.dev/icons?i=php,js,python,django,react,wordpress,postgres,threejs&perline=4" alt="PHP, JavaScript, Python, Django, React, WordPress, PostgreSQL, Three.js" width="210">
+
+![دنبال‌کننده‌ها](https://img.shields.io/github/followers/masoud1369-commits) ![آخرین تغییر](https://img.shields.io/github/last-commit/masoud1369-commits/context-meter?label=Context%20Meter)
+
+![مار مشارکت‌ها](./snake.svg)
+
+مسیر مار بر اساس فعالیت‌های عمومی تا ۱۹ دسامبر ۲۰۲۶ · [تقویم زنده](https://github.com/masoud1369-commits#js-contribution-activity)
