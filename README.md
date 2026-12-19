@@ -2,11 +2,17 @@
 
 [فارسی](./README.fa.md) · [Project notes](https://github.com/masoud1369-commits/project-portfolio) · [PHP examples](https://github.com/masoud1369-commits/php-engineering-lab)
 
-You have two guesses left. You tap **Submit** twice. How many guesses should that cost?
+If you bought your internet plan today, why would you come back to our website tomorrow?
 
-That’s a small detail from [Persian Word Finder](https://datak.ir/game_club/), one of two games I built for Datak. The server checks which turn you’re on, so a second tap can’t spend another guess. I like working on the parts of a website you only notice when they go wrong.
+One answer I came up with at Datak was ten new words to guess. I built two games for [Datak Game Club](https://datak.ir/game_club/): Persian Word Finder, with ten fresh words each day, and a monthly trivia contest. I liked the idea of people visiting an internet provider’s website just to play.
 
-I’m Masoud, a developer in Tehran. I designed and built [Datak](https://datak.ir/) and [Shasta](https://ssic.ir/) from the ground up. These days I’m working on how to give a language model just enough of a company’s documents to answer a question.
+I’m Masoud, a developer in Tehran. I designed and built [Datak](https://datak.ir/) and [Shasta](https://ssic.ir/) from the ground up. My favorite projects start with a question someone asks in the middle of an ordinary workday.
+
+### Before and after the click
+
+“Can I get fiber on my street?” and “How do I renew my plan?” call for different ads. At Datak, I used AI to target campaigns more precisely. I started my SEO work with the same customer questions, so people arriving from search could find an answer on the page. Together, those efforts helped attract more visitors and grow online sales.
+
+The team had a question too. If we change the ad’s destination today, can we still see how the old page did yesterday? I built [campaign reporting](https://github.com/masoud1369-commits/datak-campaign-analytics) that keeps each visit linked to the page the visitor actually saw.
 
 ### On my desk · [Context Meter](https://github.com/masoud1369-commits/context-meter)
 
