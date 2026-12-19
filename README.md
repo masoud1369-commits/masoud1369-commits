@@ -1,4 +1,4 @@
-![Masoud Moeini · Full-stack developer in Tehran](./header.svg)
+![Masoud Moeini · From idea to product](./journey.svg)
 
 [فارسی](./README.fa.md) · [Project notes](https://github.com/masoud1369-commits/project-portfolio) · [PHP examples](https://github.com/masoud1369-commits/php-engineering-lab)
 
@@ -33,8 +33,7 @@ The examples use fictional data. The [live fiber map](https://fiber.datak.ir/) i
 
 In a Three.js concept for TPICO, a capsule turns as you scroll. The part I enjoyed was getting it out of the way: I used the edges of each paragraph to mask the 3D scene, so the words stayed easy to read.
 
-<details>
-<summary>Tools, code and activity</summary>
+### Tools I work with
 
 <img src="https://skillicons.dev/icons?i=php,js,python,django,react,wordpress,postgres,threejs&perline=4" alt="PHP, JavaScript, Python, Django, React, WordPress, PostgreSQL and Three.js" width="210">
 
@@ -42,6 +41,10 @@ I’ve also worked with ASP.NET and written a little C. The games use JavaScript
 
 [Browse the code](https://github.com/masoud1369-commits?tab=repositories) · [Contribution history](https://github.com/masoud1369-commits#js-contribution-activity)
 
-![Public contribution graph](https://ghchart.rshah.org/087e72/masoud1369-commits)
+### Activity
 
-</details>
+![Followers](https://img.shields.io/github/followers/masoud1369-commits) ![Context Meter stars](https://img.shields.io/github/stars/masoud1369-commits/context-meter?label=Context%20Meter&style=flat)
+
+![Contribution snake · 19 December 2026](./snake.svg)
+
+<sub>Snake based on my public contributions through 19 December 2026 · [Live calendar](https://github.com/masoud1369-commits#js-contribution-activity)</sub>
