@@ -16,7 +16,7 @@ The team had a question too. If we change the ad’s destination today, can we s
 
 ### On my desk · [Context Meter](https://github.com/masoud1369-commits/context-meter)
 
-What happens when the best match is too long? I made a small playground where you can change the budget and see exactly what goes into the prompt. Try it in English or Persian.
+What happens when the best match is too long? I made a small playground where you can change the budget and see exactly what goes into the prompt. [Open it in your browser](https://masoud1369-commits.github.io/context-meter/) and try it in English or Persian.
 
 [![Last change to Context Meter](https://img.shields.io/github/last-commit/masoud1369-commits/context-meter?label=last%20change&color=087e72&style=flat-square)](https://github.com/masoud1369-commits/context-meter/commits/HEAD/)
 
@@ -27,7 +27,7 @@ What happens when the best match is too long? I made a small playground where yo
 | [![Context Meter](https://raw.githubusercontent.com/masoud1369-commits/context-meter/HEAD/preview.png)](https://github.com/masoud1369-commits/context-meter)<br>**[Context Meter](https://github.com/masoud1369-commits/context-meter)**<br>Cut the budget from 80 to 72 tokens. A shorter passage now gets a turn. | [![Fiber operations](https://raw.githubusercontent.com/masoud1369-commits/fiber-field-operations/HEAD/screens/desktop.png)](https://github.com/masoud1369-commits/fiber-field-operations)<br>**[Fiber operations](https://github.com/masoud1369-commits/fiber-field-operations)**<br>Two visits, one building. The pin changes color; the coverage count stays put. |
 | [![Shasta CMS](https://raw.githubusercontent.com/masoud1369-commits/shasta-cms/HEAD/screens/desktop.png)](https://github.com/masoud1369-commits/shasta-cms)<br>**[Shasta CMS](https://github.com/masoud1369-commits/shasta-cms)**<br>Rename a company once. Both product cards pick up the new name. | [![Rasad](https://raw.githubusercontent.com/masoud1369-commits/rasad-media-monitor/HEAD/screens/desktop.png)](https://github.com/masoud1369-commits/rasad-media-monitor)<br>**[Rasad](https://github.com/masoud1369-commits/rasad-media-monitor)**<br>What made the chart jump that day? Follow the spike back to the headlines. |
 
-The examples use fictional data. The [live fiber map](https://fiber.datak.ir/) is for the field team.
+The examples use fictional data and open in the browser: [Shasta catalog](https://masoud1369-commits.github.io/shasta-cms/) · [Campaign report](https://masoud1369-commits.github.io/datak-campaign-analytics/) · [Fiber map](https://masoud1369-commits.github.io/fiber-field-operations/) · [Rasad](https://masoud1369-commits.github.io/rasad-media-monitor/). The [live fiber map](https://fiber.datak.ir/) is for the field team.
 
 ### A little room for the text
 
