@@ -35,9 +35,13 @@ In a Three.js concept for TPICO, a capsule turns as you scroll. The part I enjoy
 
 ### Tools I work with
 
-<img src="https://skillicons.dev/icons?i=php,js,python,django,react,wordpress,postgres,threejs&perline=4" alt="PHP, JavaScript, Python, Django, React, WordPress, PostgreSQL and Three.js" width="210">
+<img src="https://skillicons.dev/icons?i=linux,bash,git,docker,js,react,threejs,nodejs,php,wordpress,python,django,postgres,mysql,dotnet,html&amp;perline=8" alt="Linux, Bash, Git, Docker, JavaScript, React, Three.js, Node.js, PHP, WordPress, Python, Django, PostgreSQL, MySQL, .NET, HTML" width="400">
 
 I’ve also worked with ASP.NET and written a little C. The games use JavaScript, PHP, the WordPress REST API and MySQL.
+
+<img src="./break.svg" width="210" alt="A cheeseburger and a glass of hot tea">
+
+I like my tea hot. By the time I find the bug, it’s usually cold. A burger has never had to wait that long.
 
 [Browse the code](https://github.com/masoud1369-commits?tab=repositories) · [Contribution history](https://github.com/masoud1369-commits#js-contribution-activity)
 

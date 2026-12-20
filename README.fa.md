@@ -32,9 +32,15 @@
 
 بازی‌ها را با JavaScript، PHP، رابط REST وردپرس و MySQL ساختم. با ASP.NET هم کار کرده‌ام و تجربهٔ مقدماتی با زبان C دارم.
 
-### ابزارها و فعالیت‌ها
+### ابزارهایی که با آن‌ها کار می‌کنم
 
-<img src="https://skillicons.dev/icons?i=php,js,python,django,react,wordpress,postgres,threejs&perline=4" alt="PHP, JavaScript, Python, Django, React, WordPress, PostgreSQL, Three.js" width="210">
+<img src="https://skillicons.dev/icons?i=linux,bash,git,docker,js,react,threejs,nodejs,php,wordpress,python,django,postgres,mysql,dotnet,html&amp;perline=8" alt="Linux, Bash, Git, Docker, JavaScript, React, Three.js, Node.js, PHP, WordPress, Python, Django, PostgreSQL, MySQL, .NET, HTML" width="400">
+
+<img src="./break.svg" width="210" alt="همبرگر و استکان چای">
+
+چای را داغ دوست دارم. معمولاً وقتی یادم می‌افتد بخورمش که باگ را پیدا کرده‌ام و چای سرد شده. همبرگر هیچ‌وقت این‌قدر منتظر نمی‌ماند.
+
+### فعالیت‌ها
 
 ![دنبال‌کننده‌ها](https://img.shields.io/github/followers/masoud1369-commits) ![آخرین تغییر](https://img.shields.io/github/last-commit/masoud1369-commits/context-meter?label=Context%20Meter)
 

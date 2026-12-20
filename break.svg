@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="128" viewBox="0 0 210 64" role="img" aria-label="Cheeseburger and a glass of hot tea">
+<rect width="210" height="64" rx="9" fill="#102332"/>
+<g fill="#64efd0" font-family="monospace" font-size="14" font-weight="bold"><text x="12" y="37">&gt;_</text><text x="101" y="37">+</text></g>
+<g stroke="#060f1a" stroke-width="2" stroke-linejoin="round">
+<path fill="#e99032" d="M40 40h48v6l-5 5H45l-5-5z"/>
+<rect x="38" y="34" width="52" height="10" rx="5" fill="#a14a26"/>
+<path fill="#ffda4b" d="M39 32h49v5H76l-8 6-8-6H39z"/>
+<path fill="#77d569" d="M38 24h52v8l-8 3-9-3-8 3-10-3-9 3-8-3z"/>
+<path fill="#ffb450" d="M39 27v-6l7-7 9-3h18l9 3 7 7v6z"/>
+<path stroke="#fff7be" d="M50 20h3m6-4h3m5 5h3m5-4h3"/>
+<path fill="#b9e4ed" d="M133 46h51l-6 6h-39z"/>
+<path stroke="#a4ddec" fill="none" stroke-width="3" d="M173 25h8v10l-9 4"/>
+<path fill="#d5f6ff" d="M141 20h34l-5 25h-24z"/>
+<path fill="#c44c16" stroke="none" d="M144 26h28l-3 17h-22z"/>
+<path stroke="#ffb950" d="M145 27h26"/>
+<path stroke="#fff" d="M147 23l3 14"/>
+</g>
+<g fill="none" stroke="#84eedd" stroke-width="2" stroke-linecap="round"><path d="M154 15q-5-3 0-6l1-2m8 8q-5-3 0-6"><animateTransform attributeName="transform" type="translate" values="0 1;0 -3;0 1" dur="3s" repeatCount="indefinite"/></path></g>
+</svg>
