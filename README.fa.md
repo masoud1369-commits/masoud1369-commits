@@ -1,49 +1,28 @@
 ![مسعود معینی؛ از ایده تا محصول](./journey.svg)
 
-[English](./README.md) · [یادداشت‌های پروژه‌ها](https://github.com/masoud1369-commits/project-portfolio/blob/HEAD/README.fa.md) · [نمونه‌کدهای PHP](https://github.com/masoud1369-commits/php-engineering-lab)
+[English](./README.md) · [لینکدین](https://www.linkedin.com/in/masoud-moeeni/) · [پروژه‌های بیشتر](https://github.com/masoud1369-commits/project-portfolio/blob/HEAD/README.fa.md)
 
-کسی که امروز اینترنت خریده، فردا برای چه به سایت ما برگردد؟
+من مسعودم، توسعه‌دهندهٔ فول‌استک در تهران. وب‌سایت‌های [داتک](https://datak.ir/) و [شستا](https://ssic.ir/) را از طراحی تا پیاده‌سازی ساختم.
 
-یکی از جواب‌هایم در داتک، ده کلمهٔ تازه برای فردا بود. برای [باشگاه بازی داتک](https://datak.ir/game_club/) دو بازی ساختم: «واژه‌یاب فارسی» با ده واژه در روز و «دانستنی‌های داتک» با یک مسابقه در ماه. دوست داشتم آدم‌ها گاهی فقط برای لذت بازی به سایت سر بزنند.
+**کسی که امروز اینترنت خریده، فردا چرا به سایت ما برگردد؟** برای [باشگاه بازی داتک](https://datak.ir/game_club/) دو بازی ساختم: واژه‌یاب فارسی با ده واژهٔ تازه در روز و مسابقهٔ ماهانهٔ دانستنی‌ها.
 
-من مسعودم. [داتک](https://datak.ir/) و [شستا](https://ssic.ir/) را از طراحی تا پیاده‌سازی کامل ساختم. بخش مورد علاقه‌ام وقتی است که یک سؤال از دل کار روزمرهٔ شرکت، تبدیل به چیزی می‌شود که مردم واقعاً از آن استفاده می‌کنند.
+### سه پروژه برای امتحان کردن
 
-### قبل از کلیک و بعد از آن
+**[Context Meter](https://github.com/masoud1369-commits/context-meter) · [اجرای دمو](https://masoud1369-commits.github.io/context-meter/)**  
+اگر مرتبط‌ترین متن در بودجهٔ توکن جا نشود، کدام متن‌ها به مدل می‌رسند؟ بودجه را کم کن و متن نهایی را ببین. این روزها روی جست‌وجوی فارسی و انتخاب متن در این ابزار کار می‌کنم.
 
-کسی که می‌پرسد «محلهٔ من فیبر دارد؟» با کسی که دنبال تمدید سرویس است، از یک تبلیغ انتظار یکسانی ندارد. در کمپین‌های داتک از هوش مصنوعی برای هدفمندتر کردن تبلیغات کمک گرفتم. برای سئو هم از همان سؤال‌های مشتری شروع کردم تا کسی که از جست‌وجو به سایت می‌رسد، جوابش را همان‌جا پیدا کند. این کارها به جذب مخاطب و افزایش فروش آنلاین کمک کرد.
+**[گزارش کمپین داتک](https://github.com/masoud1369-commits/datak-campaign-analytics) · [اجرای دمو](https://masoud1369-commits.github.io/datak-campaign-analytics/)**  
+وقتی مقصد تبلیغ عوض شد، گزارش دیروز چه می‌شود؟ هر بازدید را به صفحه‌ای وصل کردم که بازدیدکننده همان روز دیده بود.
 
-برای تیم هم یک مسئلهٔ عملی داشتیم: اگر امروز لینک تبلیغ را عوض کنیم، فردا از کجا بفهمیم صفحهٔ قبلی چقدر بازدید داشته؟ [گزارش کمپین](https://github.com/masoud1369-commits/datak-campaign-analytics/blob/HEAD/README.fa.md) را طوری ساختم که هر بازدید به نام همان صفحه‌ای بماند که کاربر آن روز دیده بود.
+**[نقشهٔ عملیات فیبر](https://github.com/masoud1369-commits/fiber-field-operations) · [اجرای دمو](https://masoud1369-commits.github.io/fiber-field-operations/)**  
+اگر تیم سه بار به یک ساختمان سر بزند، چند ساختمان پوشش داده شده؟ بازدیدها را جدا از ساختمان ذخیره کردم تا هم تاریخچه بماند، هم آمار درست باشد.
 
-### روی میز کارم
+این دموها با داده‌های ساختگی اجرا می‌شوند.
 
-این روزها روی بازیابی برداری اطلاعات شرکت و کنترل مصرف توکن کار می‌کنم. اگر مرتبط‌ترین متن آن‌قدر بلند باشد که جا نشود، چه چیزی را جایش بفرستیم؟
+### ابزارهای روزمره
 
-در [Context Meter](https://github.com/masoud1369-commits/context-meter/blob/HEAD/README.fa.md) می‌شود با چند متن ساختگی فارسی و انگلیسی این را امتحان کرد. [نسخهٔ آنلاینش](https://masoud1369-commits.github.io/context-meter/) مستقیم در مرورگر باز می‌شود. در نسخهٔ خط فرمان، برای مثال انگلیسی بودجه را از ۸۰ به ۷۲ توکن برسانید و ببینید کدام متن کوتاه‌تر وارد درخواست می‌شود.
-
-### سه لحظه از سه پروژه
-
-- [نقشهٔ فیبر](https://fiber.datak.ir/) — بازاریاب پیش از مراجعه، سابقهٔ همان ساختمان را می‌بیند. مدیر هم روی همان نقشه می‌فهمد کدام پلاک هنوز پیگیری می‌خواهد. [دموی عمومی](https://github.com/masoud1369-commits/fiber-field-operations)
-- [کاتالوگ شستا](https://github.com/masoud1369-commits/shasta-cms) — اسم شرکت را در نمونه عوض کنید. هر دو کارت محصول بدون ویرایش جداگانه به‌روز می‌شوند.
-- [رصد](https://github.com/masoud1369-commits/rasad-media-monitor) — یک روز تعداد خبرها بالا رفته. از همان نقطهٔ نمودار می‌توانید به تیترها برسید و ببینید چه اتفاقی افتاده.
-
-### جا برای خواندن
-
-در طرح مفهومی تیپیکو، یک کپسول سه‌بعدی با اسکرول صفحه می‌چرخد. قسمت جالب کار برایم این بود که چطور از جلوی نوشته‌ها کنار برود. از مرز کادرهای متن استفاده کردم تا هرجا لازم بود، بخشی از صحنهٔ Three.js را بپوشانم.
-
-بازی‌ها را با JavaScript، PHP، رابط REST وردپرس و MySQL ساختم. با ASP.NET هم کار کرده‌ام و تجربهٔ مقدماتی با زبان C دارم.
-
-### ابزارهایی که با آن‌ها کار می‌کنم
-
-<img src="https://skillicons.dev/icons?i=linux,bash,git,docker,js,react,threejs,nodejs,php,wordpress,python,django,postgres,mysql,dotnet,html&amp;perline=8" alt="Linux, Bash, Git, Docker, JavaScript, React, Three.js, Node.js, PHP, WordPress, Python, Django, PostgreSQL, MySQL, .NET, HTML" width="400">
+<img src="https://skillicons.dev/icons?i=linux,python,js,php,react,threejs,docker,postgres&amp;perline=8" width="400" alt="Linux, Python, JavaScript, PHP, React, Three.js, Docker, PostgreSQL">
 
 <img src="./break.svg" width="210" alt="همبرگر و استکان چای">
 
 چای را داغ دوست دارم. معمولاً وقتی یادم می‌افتد بخورمش که باگ را پیدا کرده‌ام و چای سرد شده. همبرگر هیچ‌وقت این‌قدر منتظر نمی‌ماند.
-
-### فعالیت‌ها
-
-![دنبال‌کننده‌ها](https://img.shields.io/github/followers/masoud1369-commits) ![آخرین تغییر](https://img.shields.io/github/last-commit/masoud1369-commits/context-meter?label=Context%20Meter)
-
-![مار مشارکت‌ها](./snake.svg)
-
-مسیر مار بر اساس فعالیت‌های عمومی تا ۱۹ دسامبر ۲۰۲۶ · [تقویم زنده](https://github.com/masoud1369-commits#js-contribution-activity)
