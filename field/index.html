@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Commit Field · Masoud Moeini</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#103d40 radial-gradient(#24605d 1px,transparent 1px) 0 0/12px 12px;min-height:100svh;display:grid;place-items:center;font:15px system-ui;color:#10232c}
+main{width:min(96vw,640px);padding:7px;background:#cad3cc;box-shadow:6px 7px #082528;border:3px outset #eef5ef}
+header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:8px}
+header{background:linear-gradient(95deg,#192c54,#146b63);color:white;letter-spacing:1px;font:bold 16px monospace}
+a{color:inherit}
+button{background:#cad3cc;border:3px outset #eef5ef;color:inherit;font:bold 15px monospace;cursor:pointer;touch-action:manipulation;padding:6px}
+button:active,[aria-pressed=true]{border-style:inset;background:#ffe193}
+output{background:#16242a;color:#ff7558;font:bold 24px monospace;padding:2px 6px;border:2px inset #ccc}
+#board{display:grid;grid-template-columns:repeat(14,1fr);border:3px inset #eee;background:#8d9c97;gap:1px}
+#board button{aspect-ratio:1;padding:0;min-width:0;font-size:clamp(14px,4vw,24px)}
+#board .open{border:0;background:#e6ece6}
+#board .flag{color:#b21d38}
+footer{font-size:13px;flex-wrap:wrap}
+#source{display:block;padding:6px 8px;font-size:12px}
+@media(max-width:470px){#board{grid-template-columns:repeat(7,1fr)}}
+</style>
+<main>
+<header>◆ COMMIT FIELD <a href="https://github.com/masoud1369-commits">Masoud ↗</a></header>
+<nav><output id="left" aria-label="Flags remaining"></output><button id="reset">↻ New</button><button id="mode" aria-pressed="false">⚑ Flag</button><output id="clock" aria-label="Seconds">000</output></nav>
+<div id="board"></div>
+<footer><strong id="status" role="status"></strong>Tap to reveal · Right-click or use Flag</footer>
+<span id="source">Local board · Loading public projects…</span>
+</main>
+<script>
+const byId = id => document.getElementById(id)
+const board = byId('board'), mode = byId('mode')
+const size = 98, total = 16
+const digits = value => String(Math.min(999,value)).padStart(3,'0')
+let cells, columns, timer, finished, marking, remaining, flags, project, projects = []
+function nearby(index){
+  return cells.filter(cell => cell.index !== index &&
+    Math.abs(cell.index % columns - index % columns) <= 1 &&
+    Math.abs(Math.floor(cell.index / columns) - Math.floor(index / columns)) <= 1)
+}
+function reset(){
+  clearInterval(timer)
+  timer = null
+  finished = marking = false
+  remaining = size - total
+  flags = total
+  project = projects[Math.floor(Math.random()*projects.length)]
+  byId('source').textContent = project ? 'Board seed: '+project.name+' · latest public push '+project.pushed_at.slice(0,10) : 'Local board'
+  byId('status').textContent = 'Find 16 bugs'
+  byId('clock').textContent = '000'
+  byId('left').textContent = digits(flags)
+  mode.setAttribute('aria-pressed','false')
+  board.replaceChildren()
+  columns = matchMedia('(max-width:470px)').matches ? 7 : 14
+  board.style.gridTemplateColumns = 'repeat('+columns+',1fr)'
+  cells = Array.from({length:size},(_,index)=>{
+    const button = document.createElement('button')
+    const cell = {index,button}
+    button.ariaLabel = 'Covered '+(index+1)
+    button.onclick = ()=> marking ? flag(cell) : reveal(cell)
+    button.oncontextmenu = event=>{event.preventDefault();flag(cell)}
+    board.append(button)
+    return cell
+  })
+}
+function start(first){
+  const safe = [first,...nearby(first.index)]
+  const available = cells.filter(cell=>!safe.includes(cell))
+  let seed = project ? project.id : Math.random()*4294967296
+  for(const char of (project?.pushed_at || '')+':'+first.index)
+    seed = Math.imul(seed ^ char.charCodeAt(0),16777619)
+  for(let count=0;count<total;count++){
+    seed = (Math.imul(seed,1664525)+1013904223) >>> 0
+    available.splice(Math.floor(seed/4294967296*available.length),1)[0].bug = true
+  }
+  const since = Date.now()
+  timer = setInterval(()=>byId('clock').textContent=digits(Math.floor((Date.now()-since)/1000)),250)
+}
+function flag(cell){
+  if(finished || cell.open || (!flags && !cell.flag)) return
+  cell.flag = !cell.flag
+  flags += cell.flag ? -1 : 1
+  cell.button.classList.toggle('flag',cell.flag)
+  cell.button.textContent = cell.flag ? '⚑' : ''
+  cell.button.ariaLabel = (cell.flag?'Flag ':'Covered ')+(cell.index+1)
+  byId('left').textContent = digits(flags)
+}
+function reveal(cell){
+  if(finished || cell.flag || cell.open) return
+  if(!timer) start(cell)
+  if(cell.bug){
+    cell.button.style.background='#ff846d'
+    return end(false)
+  }
+  cell.open = true
+  const around = nearby(cell.index)
+  const count = around.filter(other=>other.bug).length
+  cell.button.className = 'open'
+  cell.button.textContent = count || ''
+  cell.button.ariaLabel = count+' adjacent bugs'
+  cell.button.style.color = ['','#144eb3','#087442','#ba233c','#4e3388'][count] || '#643124'
+  if(--remaining===0) return end(true)
+  if(!count) around.forEach(reveal)
+}
+function end(won){
+  finished = true
+  clearInterval(timer)
+  byId('status').textContent = won?'All clear!':'Bug hit!'
+  if(won) byId('left').textContent='000'
+  for(const cell of cells.filter(other=>other.bug)){
+    cell.button.textContent = won?'⚑':'✹'
+    cell.button.ariaLabel = 'Bug'
+  }
+}
+mode.onclick = ()=> mode.setAttribute('aria-pressed',String(marking=!marking))
+byId('reset').onclick = reset
+reset()
+fetch('https://api.github.com/users/masoud1369-commits/repos?sort=pushed&per_page=30')
+  .then(response=>response.json()).then(data=>{
+    projects = data.filter(repo=>!repo.fork && repo.pushed_at)
+    if(!timer && flags===total && !marking) reset()
+    else if(projects.length) byId('source').textContent='Public project boards ready · Press New'
+  }).catch(()=>byId('source').textContent='Local board · GitHub unavailable')
+</script>
+</html>
