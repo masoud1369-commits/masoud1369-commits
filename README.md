@@ -26,3 +26,7 @@ All three demos use fictional data.
 <img src="./break.svg" width="210" alt="A cheeseburger and a glass of hot tea">
 
 I like my tea hot. By the time I find the bug, it’s usually cold. A burger has never had to wait that long.
+
+[![Play Commit Field](./field/preview.svg)](https://masoud1369-commits.github.io/masoud1369-commits/field/)
+
+Each board uses a public repo’s ID and last push time. Find all 16 bugs.
