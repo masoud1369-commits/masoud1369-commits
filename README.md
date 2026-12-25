@@ -6,7 +6,10 @@ I’m Masoud, a full-stack developer in Tehran. I designed and built [Datak](htt
 
 **If you bought an internet plan today, why come back tomorrow?** I built two games for [Datak Game Club](https://datak.ir/game_club/): a Persian word game with ten fresh words a day and a monthly trivia contest.
 
-### Three things to try
+### Four things to try
+
+**[Avakav](https://github.com/masoud1369-commits/avakav) · [Try it](https://masoud1369-commits.github.io/avakav/#en)**  
+Why did this call score 85? I linked each mark to the line behind it. Listen at 00:23 and decide whether you’d take off 15 points for the way the agent wrapped up.
 
 **[Context Meter](https://github.com/masoud1369-commits/context-meter) · [Try it](https://masoud1369-commits.github.io/context-meter/)**  
 What happens when the best match is too long? Shrink the token budget and inspect the resulting prompt. I’m working on Persian search and how to choose passages that fit.
@@ -17,7 +20,7 @@ Change an ad’s destination today. Can you still see how yesterday’s page per
 **[Fiber field operations](https://github.com/masoud1369-commits/fiber-field-operations) · [Try it](https://masoud1369-commits.github.io/fiber-field-operations/)**  
 Three visits to one building should count as one building covered. I stored visits separately so the map keeps the history without inflating coverage.
 
-All three demos use fictional data.
+These demos use fictional data.
 
 ### Tools I work with
 
