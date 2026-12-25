@@ -24,7 +24,17 @@
 
 ### ابزارهای روزمره
 
-<img src="https://skillicons.dev/icons?i=linux,python,js,php,react,threejs,docker,postgres&amp;perline=8" width="400" alt="Linux, Python, JavaScript, PHP, React, Three.js, Docker, PostgreSQL">
+**AI Trainer · ارزیابی مدل و داده**
+
+<img src="./ai-tools.svg" width="500" alt="AI Trainer, RAG, Vector databases, LLM evaluations, AI agents, Streamlit">
+
+در [رصد](https://github.com/masoud1369-commits/rasad-media-monitor/tree/main/review) ارتباط تیتر و موضوع را برچسب می‌زنم و خطاهای بازیابی را بررسی می‌کنم. در [آواکاو](https://github.com/masoud1369-commits/avakav) هر امتیاز را به جمله‌ای وصل کردم که بازبین می‌تواند بشنود و درباره‌اش تصمیم بگیرد.
+
+**فول‌استک و زیرساخت**
+
+<img src="https://skillicons.dev/icons?i=laravel,angular,react,dotnet,php,python,js,threejs,postgres,linux,docker,kubernetes&amp;perline=6" width="365" alt="Laravel, Angular, React, ASP.NET Core, PHP, Python, JavaScript, Three.js, PostgreSQL, Linux, Docker, Kubernetes">
+
+[Laravel](https://github.com/masoud1369-commits/datak-campaign-analytics/tree/main/laravel) · [Angular](https://github.com/masoud1369-commits/fiber-field-operations/tree/main/angular) · [ASP.NET Core, Docker & Kubernetes](https://github.com/masoud1369-commits/shasta-cms/tree/main/catalog-api)
 
 <img src="./break.svg" width="210" alt="همبرگر و استکان چای">
 

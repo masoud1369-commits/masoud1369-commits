@@ -24,7 +24,17 @@ These demos use fictional data.
 
 ### Tools I work with
 
-<img src="https://skillicons.dev/icons?i=linux,python,js,php,react,threejs,docker,postgres&amp;perline=8" width="400" alt="Linux, Python, JavaScript, PHP, React, Three.js, Docker, PostgreSQL">
+**AI Trainer · Human feedback & evaluation**
+
+<img src="./ai-tools.svg" width="500" alt="AI Trainer, RAG, Vector databases, LLM evaluations, AI agents, Streamlit">
+
+In [Rasad](https://github.com/masoud1369-commits/rasad-media-monitor/tree/main/review), I label Persian headlines and check where retrieval missed the topic. In [Avakav](https://github.com/masoud1369-commits/avakav), a reviewer can replay the sentence behind a score and challenge it.
+
+**Full-stack & infrastructure**
+
+<img src="https://skillicons.dev/icons?i=laravel,angular,react,dotnet,php,python,js,threejs,postgres,linux,docker,kubernetes&amp;perline=6" width="365" alt="Laravel, Angular, React, ASP.NET Core, PHP, Python, JavaScript, Three.js, PostgreSQL, Linux, Docker, Kubernetes">
+
+[Laravel](https://github.com/masoud1369-commits/datak-campaign-analytics/tree/main/laravel) · [Angular](https://github.com/masoud1369-commits/fiber-field-operations/tree/main/angular) · [ASP.NET Core, Docker & Kubernetes](https://github.com/masoud1369-commits/shasta-cms/tree/main/catalog-api)
 
 <img src="./break.svg" width="210" alt="A cheeseburger and a glass of hot tea">
 
