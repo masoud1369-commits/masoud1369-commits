@@ -1,36 +1,63 @@
-![Masoud Moeini · From idea to product](./journey.svg)
+![Masoud Moeini](./journey.svg)
 
 [فارسی](./README.fa.md) · [LinkedIn](https://www.linkedin.com/in/masoud-moeeni/) · [More projects](https://github.com/masoud1369-commits/project-portfolio)
 
-I’m Masoud, a full-stack developer in Tehran. I designed and built [Datak](https://datak.ir/) and [Shasta](https://ssic.ir/) from the ground up.
+Hi, I’m Masoud. I’m a full-stack developer in Tehran. I designed and built the websites for [Datak](https://datak.ir/) and [Shasta](https://ssic.ir/).
 
-**If you bought an internet plan today, why come back tomorrow?** I built two games for [Datak Game Club](https://datak.ir/game_club/): a Persian word game with ten fresh words a day and a monthly trivia contest.
+My favorite part of building a website for an internet provider was making a word game. I wanted people to come back to Datak the next morning, even if their internet was working just fine.
 
-### Four things to try
+### A few things I’ve built
 
-**[Avakav](https://github.com/masoud1369-commits/avakav) · [Try it](https://masoud1369-commits.github.io/avakav/#en)**  
-Why did this call score 85? I linked each mark to the line behind it. Listen at 00:23 and decide whether you’d take off 15 points for the way the agent wrapped up.
+<table>
+<tr>
+  <td width="50%" valign="top">
+    <a href="https://masoud1369-commits.github.io/avakav/#en"><img src="./pixels/avakav.webp" width="420" alt="Headset and a highlighted moment in a recording"><br><strong>Avakav · Call reviews</strong></a><br>
+    Click a score to hear the exact moment a support agent lost points on a call in Persian.
+  </td>
+  <td width="50%" valign="top">
+    <a href="https://datak.ir/game_club/"><img src="./pixels/games.webp" width="420" alt="A word puzzle on a retro computer next to a trophy"><br><strong>Datak Game Club</strong></a><br>
+    Ten new Persian words to guess every day. For trivia fans, I added a monthly quiz.
+  </td>
+</tr>
+<tr>
+  <td width="50%" valign="top">
+    <a href="https://masoud1369-commits.github.io/fiber-field-operations/"><img src="./pixels/fiber.webp" width="420" alt="A field worker following a cable through a neighborhood"><br><strong>Fiber rollout map</strong></a><br>
+    Before knocking, field reps can tap a building to see how the last visit went.
+  </td>
+  <td width="50%" valign="top">
+    <a href="https://masoud1369-commits.github.io/rasad-media-monitor/"><img src="./pixels/rasad.webp" width="420" alt="A magnifier over a newspaper and a rising chart"><br><strong>Rasad · Persian news</strong></a><br>
+    I use Rasad to spot a surge in news coverage and read the headlines behind it.
+  </td>
+</tr>
+<tr>
+  <td width="50%" valign="top">
+    <a href="https://masoud1369-commits.github.io/context-meter/"><img src="./pixels/context.webp" width="420" alt="A little robot fitting documents into a computer"><br><strong>Context Meter</strong></a><br>
+    Shrink the space in an AI prompt and watch which search results still fit.
+  </td>
+  <td width="50%" valign="top">
+    <a href="https://masoud1369-commits.github.io/shasta-cms/"><img src="./pixels/shasta.webp" width="420" alt="An illustrated industrial catalog in front of a factory"><br><strong>Shasta product catalog</strong></a><br>
+    Pick a province to see what’s made there and which Shasta companies make it.
+  </td>
+</tr>
+<tr>
+  <td width="50%" valign="top">
+    <a href="https://masoud1369-commits.github.io/datak-campaign-analytics/"><img src="./pixels/campaign.webp" width="420" alt="A loudspeaker pointing to two different web pages"><br><strong>Datak ad reports</strong></a><br>
+    These reports show how many visitors each page got before and after an ad changed destinations.
+  </td>
+  <td width="50%" valign="top">
+    <a href="https://github.com/masoud1369-commits/bi-dashboard"><img src="./pixels/sales.webp" width="420" alt="A receipt printer and a screen showing sales figures"><br><strong>Internet plan sales</strong></a><br>
+    A Streamlit dashboard for comparing internet plan sales by city, sales rep and month.
+  </td>
+</tr>
+</table>
 
-**[Context Meter](https://github.com/masoud1369-commits/context-meter) · [Try it](https://masoud1369-commits.github.io/context-meter/)**  
-What happens when the best match is too long? Shrink the token budget and inspect the resulting prompt. I’m working on Persian search and how to choose passages that fit.
-
-**[Datak campaign analytics](https://github.com/masoud1369-commits/datak-campaign-analytics) · [Try it](https://masoud1369-commits.github.io/datak-campaign-analytics/)**  
-Change an ad’s destination today. Can you still see how yesterday’s page performed? I tied each visit to the page the visitor actually saw.
-
-**[Fiber field operations](https://github.com/masoud1369-commits/fiber-field-operations) · [Try it](https://masoud1369-commits.github.io/fiber-field-operations/)**  
-Three visits to one building should count as one building covered. I stored visits separately so the map keeps the history without inflating coverage.
-
-These demos use fictional data.
+I made separate demos with fictional data for my client projects. The [Datak games](https://datak.ir/game_club/) are live on the site.
 
 ### Tools I work with
 
-**AI Trainer · Human feedback & evaluation**
+As an **AI Trainer**, I read the headlines [Rasad](https://github.com/masoud1369-commits/rasad-media-monitor/tree/main/review) finds and flag the ones that mention a keyword but miss the point.
 
 <img src="./ai-tools.svg" width="500" alt="AI Trainer, RAG, Vector databases, LLM evaluations, AI agents, Streamlit">
-
-In [Rasad](https://github.com/masoud1369-commits/rasad-media-monitor/tree/main/review), I label Persian headlines and check where retrieval missed the topic. In [Avakav](https://github.com/masoud1369-commits/avakav), a reviewer can replay the sentence behind a score and challenge it.
-
-**Full-stack & infrastructure**
 
 <img src="https://skillicons.dev/icons?i=laravel,angular,react,dotnet,php,python,js,threejs,postgres,linux,docker,kubernetes&amp;perline=6" width="365" alt="Laravel, Angular, React, ASP.NET Core, PHP, Python, JavaScript, Three.js, PostgreSQL, Linux, Docker, Kubernetes">
 
@@ -38,8 +65,8 @@ In [Rasad](https://github.com/masoud1369-commits/rasad-media-monitor/tree/main/r
 
 <img src="./break.svg" width="210" alt="A cheeseburger and a glass of hot tea">
 
-I like my tea hot. By the time I find the bug, it’s usually cold. A burger has never had to wait that long.
+My tea usually goes cold before I find the bug. My burger never lasts that long.
+
+I hid 16 bugs in the grid below. Click to play.
 
 [![Play Commit Field](./field/preview.svg)](https://masoud1369-commits.github.io/masoud1369-commits/field/)
-
-Each board uses a public repo’s ID and last push time. Find all 16 bugs.

@@ -1,36 +1,63 @@
-![مسعود معینی؛ از ایده تا محصول](./journey.svg)
+![مسعود معینی](./journey.svg)
 
-[English](./README.md) · [لینکدین](https://www.linkedin.com/in/masoud-moeeni/) · [پروژه‌های بیشتر](https://github.com/masoud1369-commits/project-portfolio/blob/HEAD/README.fa.md)
+[English](./README.md) · [لینکدین](https://www.linkedin.com/in/masoud-moeeni/) · [بقیهٔ کارهام](https://github.com/masoud1369-commits/project-portfolio/blob/HEAD/README.fa.md)
 
-من مسعودم، توسعه‌دهندهٔ فول‌استک در تهران. وب‌سایت‌های [داتک](https://datak.ir/) و [شستا](https://ssic.ir/) را از طراحی تا پیاده‌سازی ساختم.
+سلام، من مسعودم. تهران زندگی می‌کنم و برنامه‌نویس فول‌استکم. طراحی و برنامه‌نویسی سایت‌های [داتک](https://datak.ir/) و [شستا](https://ssic.ir/) کار منه.
 
-**کسی که امروز اینترنت خریده، فردا چرا به سایت ما برگردد؟** برای [باشگاه بازی داتک](https://datak.ir/game_club/) دو بازی ساختم: واژه‌یاب فارسی با ده واژهٔ تازه در روز و مسابقهٔ ماهانهٔ دانستنی‌ها.
+از بین همهٔ چیزهایی که برای یه شرکت اینترنتی ساختم، خودم بازی حدس کلمه رو بیشتر دوست دارم. دلم می‌خواست فردای روزی که اینترنتت رو تمدید کردی هم یه بهونه برای سر زدن به سایت داتک داشته باشی.
 
-### چهار پروژه برای امتحان کردن
+### چند تا از کارهام
 
-**[آواکاو](https://github.com/masoud1369-commits/avakav/blob/HEAD/README.fa.md) · [اجرای دمو](https://masoud1369-commits.github.io/avakav/)**  
-چرا این تماس ۸۵ گرفت؟ در آواکاو هر امتیاز را به یک جمله وصل کردم. ثانیهٔ ۲۳ را گوش کن و ببین تو هم بابت جمع‌بندی تماس ۱۵ امتیاز کم می‌کنی یا نه.
+<table dir="rtl">
+<tr>
+  <td width="50%" valign="top" dir="rtl" align="right">
+    <a href="https://masoud1369-commits.github.io/avakav/"><img src="./pixels/avakav.webp" width="420" alt="هدفون و بخشی از صدای ضبط‌شده"><br><strong>آواکاو؛ ارزیابی تماس‌ها</strong></a><br>
+    روی نمرهٔ تماس پشتیبانی بزن تا همون چند ثانیه‌ای رو بشنوی که بابتش امتیاز کم شده.
+  </td>
+  <td width="50%" valign="top" dir="rtl" align="right">
+    <a href="https://datak.ir/game_club/"><img src="./pixels/games.webp" width="420" alt="بازی کلمه‌ها روی یک کامپیوتر قدیمی کنار جام قهرمانی"><br><strong>باشگاه بازی داتک</strong></a><br>
+    هر روز ده کلمهٔ فارسی حدس بزن. ماهی یه بار هم مسابقهٔ اطلاعات عمومی داریم.
+  </td>
+</tr>
+<tr>
+  <td width="50%" valign="top" dir="rtl" align="right">
+    <a href="https://masoud1369-commits.github.io/fiber-field-operations/"><img src="./pixels/fiber.webp" width="420" alt="بازاریاب و مسیر فیبر نوری بین خونه‌های محله"><br><strong>نقشهٔ بازدیدهای فیبر نوری</strong></a><br>
+    بازاریاب قبل از زنگ زدن به هر خونه، روی نقشه نتیجهٔ بازدید قبلی رو می‌بینه.
+  </td>
+  <td width="50%" valign="top" dir="rtl" align="right">
+    <a href="https://masoud1369-commits.github.io/rasad-media-monitor/"><img src="./pixels/rasad.webp" width="420" alt="ذره‌بین روی روزنامه و نمودار خبرها"><br><strong>رصد؛ پایش اخبار فارسی</strong></a><br>
+    توی رصد می‌بینم این هفته چه موضوعی خبرساز شده و تیترهاش رو می‌خونم.
+  </td>
+</tr>
+<tr>
+  <td width="50%" valign="top" dir="rtl" align="right">
+    <a href="https://masoud1369-commits.github.io/context-meter/"><img src="./pixels/context.webp" width="420" alt="رباتی که برگه‌ها رو توی کامپیوتر جا می‌ده"><br><strong>Context Meter</strong></a><br>
+    فضای پیام رو کم کن و ببین کدوم نتایج جست‌وجو هنوز توی ورودی مدل هوش مصنوعی جا می‌شن.
+  </td>
+  <td width="50%" valign="top" dir="rtl" align="right">
+    <a href="https://masoud1369-commits.github.io/shasta-cms/"><img src="./pixels/shasta.webp" width="420" alt="کتاب محصولات صنعتی جلوی یک کارخونه"><br><strong>کاتالوگ محصولات شستا</strong></a><br>
+    توی سایت شستا می‌تونی یه استان رو انتخاب کنی و ببینی شرکت‌های اونجا چی تولید می‌کنن.
+  </td>
+</tr>
+<tr>
+  <td width="50%" valign="top" dir="rtl" align="right">
+    <a href="https://masoud1369-commits.github.io/datak-campaign-analytics/"><img src="./pixels/campaign.webp" width="420" alt="بلندگوی تبلیغاتی و دو صفحهٔ وب"><br><strong>گزارش تبلیغات داتک</strong></a><br>
+    وقتی لینک آگهی عوض می‌شه، تعداد بازدیدکننده‌های صفحهٔ قبلی و جدید رو جدا می‌بینی.
+  </td>
+  <td width="50%" valign="top" dir="rtl" align="right">
+    <a href="https://github.com/masoud1369-commits/bi-dashboard"><img src="./pixels/sales.webp" width="420" alt="نمودار فروش کنار چاپگر رسید"><br><strong>داشبورد فروش اینترنت</strong></a><br>
+    این داشبورد فروش طرح‌های اینترنت رو به تفکیک شهر، فروشنده و ماه شمسی نشون می‌ده.
+  </td>
+</tr>
+</table>
 
-**[Context Meter](https://github.com/masoud1369-commits/context-meter) · [اجرای دمو](https://masoud1369-commits.github.io/context-meter/)**  
-اگر مرتبط‌ترین متن در بودجهٔ توکن جا نشود، کدام متن‌ها به مدل می‌رسند؟ بودجه را کم کن و متن نهایی را ببین. این روزها روی جست‌وجوی فارسی و انتخاب متن در این ابزار کار می‌کنم.
+برای پروژه‌های کاری، دموهای جدا با داده‌های ساختگی ساختم. [بازی‌های داتک](https://datak.ir/game_club/) رو می‌تونی روی خود سایت بازی کنی.
 
-**[گزارش کمپین داتک](https://github.com/masoud1369-commits/datak-campaign-analytics) · [اجرای دمو](https://masoud1369-commits.github.io/datak-campaign-analytics/)**  
-وقتی مقصد تبلیغ عوض شد، گزارش دیروز چه می‌شود؟ هر بازدید را به صفحه‌ای وصل کردم که بازدیدکننده همان روز دیده بود.
+### ابزارهایی که باهاشون کار می‌کنم
 
-**[نقشهٔ عملیات فیبر](https://github.com/masoud1369-commits/fiber-field-operations) · [اجرای دمو](https://masoud1369-commits.github.io/fiber-field-operations/)**  
-اگر تیم سه بار به یک ساختمان سر بزند، چند ساختمان پوشش داده شده؟ بازدیدها را جدا از ساختمان ذخیره کردم تا هم تاریخچه بماند، هم آمار درست باشد.
-
-این دموها با داده‌های ساختگی اجرا می‌شوند.
-
-### ابزارهای روزمره
-
-**AI Trainer · ارزیابی مدل و داده**
+یکی از کارهام به‌عنوان **AI Trainer** اینه که تیترهای فارسی رو توی [رصد](https://github.com/masoud1369-commits/rasad-media-monitor/tree/main/review) بخونم و اون‌هایی رو که کلمهٔ درست دارن ولی موضوعشون بی‌ربطه، علامت بزنم.
 
 <img src="./ai-tools.svg" width="500" alt="AI Trainer, RAG, Vector databases, LLM evaluations, AI agents, Streamlit">
-
-در [رصد](https://github.com/masoud1369-commits/rasad-media-monitor/tree/main/review) ارتباط تیتر و موضوع را برچسب می‌زنم و خطاهای بازیابی را بررسی می‌کنم. در [آواکاو](https://github.com/masoud1369-commits/avakav) هر امتیاز را به جمله‌ای وصل کردم که بازبین می‌تواند بشنود و درباره‌اش تصمیم بگیرد.
-
-**فول‌استک و زیرساخت**
 
 <img src="https://skillicons.dev/icons?i=laravel,angular,react,dotnet,php,python,js,threejs,postgres,linux,docker,kubernetes&amp;perline=6" width="365" alt="Laravel, Angular, React, ASP.NET Core, PHP, Python, JavaScript, Three.js, PostgreSQL, Linux, Docker, Kubernetes">
 
@@ -38,8 +65,8 @@
 
 <img src="./break.svg" width="210" alt="همبرگر و استکان چای">
 
-چای را داغ دوست دارم. معمولاً وقتی یادم می‌افتد بخورمش که باگ را پیدا کرده‌ام و چای سرد شده. همبرگر هیچ‌وقت این‌قدر منتظر نمی‌ماند.
+تا باگ رو پیدا کنم، چایم سرد شده. همبرگر تا حالا به اون مرحله نرسیده.
 
-[![برای بازی کلیک کن](./field/preview.svg)](https://masoud1369-commits.github.io/masoud1369-commits/field/)
+۱۶ تا باگ هم این پایین قایم کردم. روی تصویر بزن و پیداشون کن.
 
-هر صفحه از شناسه و زمان آخرین پوش یکی از مخزن‌های عمومی من ساخته می‌شود.
+[![بازی پیدا کردن باگ‌ها](./field/preview.svg)](https://masoud1369-commits.github.io/masoud1369-commits/field/)
